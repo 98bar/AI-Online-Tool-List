@@ -98,3 +98,4 @@
 - 📓GitHub Copilot：https://github.com/features/copilot
 - 📓AI知识库：https://ssw9noe1h6.feishu.cn/wiki/wikcn59pPXfAiF1ONajdPzvhA9d
 - 📓CodeGeex编程：https://codegeex.cn/zh-CN/
+- - 🎵RemoveVocals.app（免费浏览器内AI人声分离，无需上传）：https://removevocals.app/
